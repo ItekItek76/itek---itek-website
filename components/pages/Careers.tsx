@@ -21,9 +21,11 @@ export default function Careers({ lang }: { lang: Lang }) {
           </div>
         </dl>
       </div>
-      <div className="mt-12 grid gap-6 sm:grid-cols-2">
-        <Image src="/food/careers-celebration.jpg" alt={t.teamPhoto} width={960} height={1200} sizes="(max-width: 640px) 100vw, 50vw" className="aspect-[4/5] w-full rounded-3xl object-cover" />
-        <Image src="/food/careers-team.jpg" alt={t.photo} width={756} height={945} sizes="(max-width: 640px) 100vw, 50vw" className="aspect-[4/5] w-full rounded-3xl object-cover" />
+      <div className="mt-12 grid gap-6 sm:grid-cols-3">
+        <Image src="/food/careers-group.jpg" alt={t.teamPhoto} width={1521} height={1241} sizes="(max-width: 640px) 100vw, 66vw" className="aspect-[1521/1241] w-full rounded-3xl object-cover sm:col-span-2" />
+        <div className="relative aspect-[4/5] overflow-hidden rounded-3xl sm:aspect-auto">
+          <Image src="/food/careers-team.jpg" alt={t.photo} fill sizes="(max-width: 640px) 100vw, 33vw" className="object-cover" />
+        </div>
       </div>
 
       <h2 className="display mt-20 text-4xl text-green sm:text-5xl">{t.valuesTitle}</h2>
