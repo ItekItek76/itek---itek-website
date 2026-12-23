@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { menuPdf } from "@/content/site";
+import { menuPdf, site } from "@/content/site";
 import { dict, href, htmlLang, langNames, langs, type Lang } from "@/content/i18n";
 
 export default function Nav({ lang }: { lang: Lang }) {
@@ -30,7 +30,7 @@ export default function Nav({ lang }: { lang: Lang }) {
               </li>
             ))}
           </ul>
-          <a href={href(lang, "/order/")} className="btn-yolk whitespace-nowrap !px-3 !py-2 !text-sm sm:!px-5">{t.order}</a>
+          <a href={site.orderUrl} target="_blank" rel="noopener" className="btn-yolk whitespace-nowrap !px-3 !py-2 !text-sm sm:!px-5">{t.order}</a>
         </div>
       </div>
     </header>

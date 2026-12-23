@@ -7,7 +7,7 @@ import Fire from "@/components/Fire";
 
 export default function Home({ lang }: { lang: Lang }) {
   const t = dict[lang];
-  const order = href(lang, "/order/");
+  const order = site.orderUrl;
   return (
     <>
       <section className="bg-green text-white">
@@ -16,7 +16,7 @@ export default function Home({ lang }: { lang: Lang }) {
             <HalalBadge lang={lang} />
             <h1 className="display mt-6 text-6xl sm:text-7xl lg:text-8xl">{t.hero.title}</h1>
             <p className="lead mt-6 max-w-lg text-white/85">{t.hero.body}</p>
-            <a href={order} className="btn-yolk mt-8">{t.nav.order}</a>
+            <a href={order} target="_blank" rel="noopener" className="btn-yolk mt-8">{t.nav.order}</a>
             <a href={site.mapsLink} target="_blank" rel="noopener noreferrer" className="mt-5 flex w-fit items-center gap-2 text-sm font-semibold text-white/90 underline-offset-4 hover:underline">
               <span aria-hidden="true" className="text-base text-yolk">★</span>
               {t.reviews.rating.replace("{score}", googleRating)}
@@ -47,7 +47,7 @@ export default function Home({ lang }: { lang: Lang }) {
           ))}
         </ul>
         <div className="mt-10 flex flex-wrap gap-3">
-          <a href={order} className="btn-green">{t.nav.order}</a>
+          <a href={order} target="_blank" rel="noopener" className="btn-green">{t.nav.order}</a>
           <a href={menuPdf} target="_blank" rel="noopener" className="btn-attn btn-outline-green">{t.fullMenu} <span aria-hidden="true" className="attn-arrow">→</span></a>
         </div>
       </section>
