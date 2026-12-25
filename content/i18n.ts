@@ -109,7 +109,7 @@ const en = {
       { label: "Media and partnerships", message: "Hello Itek Itek, I have a media or partnership enquiry." },
     ],
   },
-  order: { title: "Order online", open: "Open full-screen e-shop", frame: "Itek Itek e-shop" },
+  order: { title: "Order online", open: "Order on our e-shop" },
   footer: {
     blurb: "We serve halal roast duck to Malaysians from all backgrounds. Our table welcomes families, friends and colleagues who enjoy sharing a meal.",
     find: "Find us",
@@ -222,7 +222,7 @@ const ms: Dict = {
       { label: "Media dan kerjasama", message: "Helo Itek Itek, saya ada pertanyaan tentang media atau kerjasama." },
     ],
   },
-  order: { title: "Pesan online", open: "Buka e-kedai skrin penuh", frame: "E-kedai Itek Itek" },
+  order: { title: "Pesan online", open: "Pesan di e-kedai kami" },
   footer: {
     blurb: "Kami menghidangkan itik panggang halal kepada rakyat Malaysia daripada semua latar belakang. Meja kami mengalu-alukan keluarga, rakan dan rakan sekerja yang gemar makan bersama.",
     find: "Cari kami",
@@ -333,7 +333,7 @@ const zh: Dict = {
       { label: "媒体与合作", message: "您好 Itek Itek，我想洽谈媒体或合作事宜。" },
     ],
   },
-  order: { title: "在线订购", open: "全屏打开网店", frame: "Itek Itek 网店" },
+  order: { title: "在线订购", open: "前往网店订购" },
   footer: {
     blurb: "我们为各族马来西亚人供应清真烧鸭，欢迎家人、朋友和同事前来同桌用餐。",
     find: "地址",
